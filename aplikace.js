@@ -35,6 +35,23 @@
   };
   let aktivniPodklad = podklady.mapa.addTo(mapa);
 
+  /* Záloha: když se mapa ČÚZK nenačte (výpadek, blokovaná síť),
+     přepne se na OpenStreetMap, aby děti vždycky viděly mapu. */
+  const zalozni = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '© <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>',
+  });
+  let nacteno = 0, chyby = 0;
+  podklady.mapa.on("tileload", () => nacteno++);
+  podklady.mapa.on("tileerror", () => {
+    chyby++;
+    if (chyby >= 4 && nacteno === 0 && aktivniPodklad === podklady.mapa) {
+      mapa.removeLayer(podklady.mapa);
+      podklady.mapa = zalozni;
+      aktivniPodklad = zalozni.addTo(mapa);
+    }
+  });
+
   /* přepínač Mapa / Letecká */
   const prepinacMapy = L.control({ position: "topright" });
   prepinacMapy.onAdd = () => {
@@ -250,6 +267,7 @@
 
   if (rezimUprav) {
     $("upravy-pruh").hidden = false;
+    document.body.classList.add("upravy");
     $("uvod").hidden = true;
     mapa.on("click", (e) => ukazSouradnice(e.latlng, "Kliknuté místo"));
   }

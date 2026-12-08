@@ -51,6 +51,8 @@ html, body {
   text-align: center;
 }
 
+body.upravy .leaflet-top { top: 34px; }
+
 /* ---------- mapa ---------- */
 #mapa {
   position: fixed;
