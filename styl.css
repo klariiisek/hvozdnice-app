@@ -152,6 +152,40 @@ html, body {
 }
 .ukol strong { display: block; margin-bottom: 4px; }
 
+.kviz {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-left: 6px solid #7b4fa8; border-radius: 8px;
+  background: #f1eaf8;
+}
+.kviz p { margin: 4px 0 10px; font-size: 1.05rem; }
+.odpoved {
+  display: block;
+  width: 100%;
+  margin: 6px 0;
+  padding: 12px;
+  border: 2px solid #7b4fa8; border-radius: 10px;
+  background: #fff; color: var(--text);
+  font-size: 1rem; text-align: left;
+  cursor: pointer;
+}
+.odpoved.spravne { background: #c8efcf; border-color: #2e8b57; font-weight: 700; }
+.odpoved.spatne  { background: #f8d4d4; border-color: #c0392b; text-decoration: line-through; }
+.odpoved:disabled { cursor: default; }
+.kviz-vysledek { font-weight: 700; min-height: 1.2em; }
+
+/* zelená fajfka na kolečku po vyřešeném kvízu */
+.kolecko { position: relative; }
+.kolecko.hotovo::after {
+  content: "✓";
+  position: absolute; right: -6px; top: -6px;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: #2e8b57; color: #fff;
+  font-size: .8rem; line-height: 20px; text-align: center;
+  border: 2px solid #fff;
+}
+
 .navigace { display: flex; gap: 10px; margin-top: 10px; }
 .navigace button {
   flex: 1;

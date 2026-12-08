@@ -63,6 +63,47 @@
             <figcaption>${escapuj(foto.popisek)}</figcaption>`;
   }
 
+  /* ---------- kvíz ---------- */
+  const vyreseno = new Set();
+
+  function htmlKvizu(s) {
+    if (!s.kviz) return "";
+    const pismena = ["A", "B", "C", "D"];
+    return `
+      <div class="kviz">
+        <strong>❓ Kvíz</strong>
+        <p>${escapuj(s.kviz.otazka)}</p>
+        ${s.kviz.odpovedi.map((o, j) =>
+          `<button class="odpoved" data-j="${j}">${pismena[j]}) ${escapuj(o)}</button>`).join("")}
+        <p class="kviz-vysledek" aria-live="polite"></p>
+      </div>`;
+  }
+
+  function pripojKviz(s, i) {
+    if (!s.kviz) return;
+    const tlacitka = document.querySelectorAll(".odpoved");
+    const vysledek = document.querySelector(".kviz-vysledek");
+    const oznacSpravne = () => {
+      tlacitka.forEach((b) => (b.disabled = true));
+      tlacitka[s.kviz.spravne].classList.add("spravne");
+      vysledek.textContent = "Správně! 🎉";
+    };
+    if (vyreseno.has(i)) oznacSpravne();
+    tlacitka.forEach((b) =>
+      b.addEventListener("click", () => {
+        if (Number(b.dataset.j) === s.kviz.spravne) {
+          vyreseno.add(i);
+          oznacSpravne();
+          const el = znacky[i].getElement();
+          if (el) el.querySelector(".kolecko").classList.add("hotovo");
+        } else {
+          b.classList.add("spatne");
+          b.disabled = true;
+          vysledek.textContent = "To není ono, zkus to znovu.";
+        }
+      }));
+  }
+
   function otevri(i) {
     const s = STANOVISTE[i];
     aktualni = i;
@@ -74,7 +115,7 @@
 
     $("panel-obsah").innerHTML = `
       <h2><span class="cislo" style="background:${barva(s)}">${escapuj(s.cislo)}</span>${escapuj(s.nazev)}</h2>
-      <p class="kde">${escapuj(s.kde)}</p>
+      <p class="kde">${s.tabule ? `Tabule č. ${escapuj(s.tabule)} · ` : ""}${escapuj(s.kde)}</p>
       <div class="prepinac" role="group" aria-label="Vyber fotku">
         <button data-foto="driv" aria-pressed="true">Dřív</button>
         <button data-foto="dnes" aria-pressed="false">Dnes</button>
@@ -82,6 +123,7 @@
       <figure class="foto" id="foto" style="margin:0"></figure>
       <p class="text">${escapuj(s.text)}</p>
       <div class="ukol"><strong>✏️ Úkol</strong>${escapuj(s.ukol)}</div>
+      ${htmlKvizu(s)}
       <div class="navigace">
         <button id="predchozi" ${i === 0 ? "disabled" : ""}>← Předchozí</button>
         <button id="dalsi" ${i === STANOVISTE.length - 1 ? "disabled" : ""}>Další →</button>
@@ -103,6 +145,7 @@
     document.querySelectorAll(".prepinac button").forEach((b) =>
       b.addEventListener("click", () => ukazFoto(b.dataset.foto)));
     ukazFoto("driv");
+    pripojKviz(s, i);
 
     $("predchozi").addEventListener("click", () => otevri(i - 1));
     $("dalsi").addEventListener("click", () => otevri(i + 1));

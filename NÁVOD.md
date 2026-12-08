@@ -16,8 +16,10 @@ Děti ji otevřou načtením QR kódu, nic neinstalují a nikam se nepřihlašuj
 ## 1. Vyzkoušení na počítači
 Dvakrát klikni na `index.html` a stránka se otevře v prohlížeči. Je potřeba internet, protože z něj se načítá mapa.
 
-## 2. Přesné polohy stanovišť (nutné!)
-Kolečka jsou zatím rozmístěná **jen orientačně**. Je potřeba je posunout na skutečná místa:
+## 2. Polohy stanovišť
+Kolečka stojí u **skutečných tabulí naučné stezky**. Jejich polohy jsou převzaté
+z OpenStreetMap (tabule č. 1–9 a 14). Při návštěvě v terénu se vyplatí je zkontrolovat.
+Kdyby některé kolečko nesedělo, posuneš ho takto:
 
 1. Otevři stránku a na konec adresy v prohlížeči připiš `?upravy`, například
    `…/index.html?upravy`.
@@ -32,9 +34,10 @@ po skutečné cestě, naklikej v režimu úprav body podél cesty a vlož je do 
 například `const TRASA = [[49.91, 17.83], [49.909, 17.829], ...];`.
 
 ## 3. Fotky
-- Staré fotky (**dřív**) jsou už připravené ve složce `fotky/`
-  (`01-driv.jpg` až `09-driv.jpg`). Jsou vyříznuté z brožury a z map.
-- Současné fotky (**dnes**) ulož jako `01-dnes.jpg`, `02-dnes.jpg` … `09-dnes.jpg`.
+- Staré fotky (**dřív**) jsou už připravené ve složce `fotky/`. Číslo v názvu souboru
+  odpovídá číslu stanoviště (`01-driv.jpg` … `10-driv.jpg`). Pro stanoviště 2 (lužní les)
+  stará fotka zatím chybí.
+- Současné fotky (**dnes**) ulož jako `01-dnes.jpg`, `02-dnes.jpg` … `10-dnes.jpg`.
   Dokud chybí, aplikace ukáže šedé okénko „Fotka zatím chybí“.
 - Fotky zmenši zhruba na 1200 px na delší straně, aby se dětem rychle načítaly na mobilních datech.
 - U každé fotky uprav v `stanoviste.js` popisek a uveď zdroj (např. „Mapy.cz, 2024“).
@@ -59,6 +62,9 @@ Když později něco změníš, nahraj upravený soubor znovu stejným způsobem
 ## Co aplikace umí
 - Barevná kolečka s čísly. Barva podle tématu: fialová úvod, hnědá kameny, modrá voda, zelená les.
 - Po kliknutí se otevře panel s textem, úkolem a fotkami. Mezi nimi se přepíná tlačítky **Dřív / Dnes**.
+- U každého stanoviště je **kvíz** se třemi odpověďmi. Špatná odpověď se přeškrtne,
+  po správné se na kolečku v mapě objeví zelená fajfka.
+- U stanoviště je uvedené i **číslo tabule** v terénu (stanoviště 10 = tabule č. 14 cestou zpátky).
 - Tlačítka **Předchozí / Další** pro procházení stanovišť popořadě.
 - Tlačítko **📍 Kde jsem?** ukáže modrou tečku na místě, kde dítě stojí. Funguje jen po zveřejnění (https)
   a když prohlížeč dostane povolení k poloze.
