@@ -73,6 +73,21 @@ html, body {
 }
 .leaflet-div-icon.kolecko-obal { background: none; border: none; }
 
+.prepinac-mapy {
+  display: flex;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .3);
+}
+.prepinac-mapy button {
+  padding: 10px 14px;
+  border: none;
+  background: #fff; color: var(--zelena);
+  font-size: .95rem; font-weight: 700;
+  cursor: pointer;
+}
+.prepinac-mapy button[aria-pressed="true"] { background: var(--zelena); color: #fff; }
+
 .tlacitko-poloha {
   position: fixed;
   right: 12px; bottom: 24px;

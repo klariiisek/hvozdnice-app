@@ -70,6 +70,7 @@ Když později něco změníš, nahraj upravený soubor znovu stejným způsobem
   a když prohlížeč dostane povolení k poloze.
 
 ## Do SOČ (metodika)
-Aplikace je postavená na knihovně Leaflet, mapové podklady jsou z OpenStreetMap.
-Obojí je zdarma a s otevřenou licencí. Ve stránce je vždy uvedeno „© přispěvatelé OpenStreetMap“
+Aplikace je postavená na knihovně Leaflet. Mapové podklady jsou od ČÚZK:
+Základní topografická mapa a Ortofoto (letecká mapa). Jsou to otevřená data, která se smí používat zdarma.
+Polohy tabulí naučné stezky jsou převzaté z OpenStreetMap. V rohu mapy je vždy uvedeno „© ČÚZK“
 a to tam musí zůstat.

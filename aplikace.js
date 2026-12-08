@@ -22,10 +22,37 @@
   /* ---------- mapa ---------- */
   const mapa = L.map("mapa", { zoomControl: false });
   L.control.zoom({ position: "topleft" }).addTo(mapa);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
-    attribution: '© <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>',
-  }).addTo(mapa);
+  /* Mapové podklady ČÚZK (oficiální mapy ČR, otevřená data, zdarma). */
+  const podklady = {
+    mapa: L.tileLayer("https://ags.cuzk.gov.cz/arcgis1/rest/services/ZTM_WM/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 20,
+      attribution: 'Základní topografická mapa © <a href="https://cuzk.gov.cz">ČÚZK</a>',
+    }),
+    letecka: L.tileLayer("https://ags.cuzk.gov.cz/arcgis1/rest/services/ORTOFOTO_WM/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 20,
+      attribution: 'Ortofoto © <a href="https://cuzk.gov.cz">ČÚZK</a>',
+    }),
+  };
+  let aktivniPodklad = podklady.mapa.addTo(mapa);
+
+  /* přepínač Mapa / Letecká */
+  const prepinacMapy = L.control({ position: "topright" });
+  prepinacMapy.onAdd = () => {
+    const div = L.DomUtil.create("div", "prepinac-mapy");
+    div.innerHTML = `
+      <button data-podklad="mapa" aria-pressed="true">🗺️ Mapa</button>
+      <button data-podklad="letecka" aria-pressed="false">🛰️ Letecká</button>`;
+    L.DomEvent.disableClickPropagation(div);
+    div.querySelectorAll("button").forEach((b) =>
+      b.addEventListener("click", () => {
+        mapa.removeLayer(aktivniPodklad);
+        aktivniPodklad = podklady[b.dataset.podklad].addTo(mapa);
+        div.querySelectorAll("button").forEach((x) =>
+          x.setAttribute("aria-pressed", String(x === b)));
+      }));
+    return div;
+  };
+  prepinacMapy.addTo(mapa);
 
   const bodyTrasy = TRASA.length ? TRASA : STANOVISTE.map((s) => s.poloha);
   L.polyline(bodyTrasy, { color: "#e0a800", weight: 5, opacity: 0.9, dashArray: "10 8" }).addTo(mapa);
