@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Naučná stezka Hvozdnice</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+  <header class="hlavicka">
+    <div>
+      <h1 id="nazev">Naučná stezka Hvozdnice</h1>
+      <p id="podnadpis"></p>
+    </div>
+    <button id="tlacitko-info" class="kulate" aria-label="Jak to funguje">?</button>
+  </header>
+
+  <div id="upravy-pruh" class="upravy-pruh" hidden>
+    Režim úprav: klikni do mapy nebo přetáhni kolečko a zkopíruj si polohu.
+  </div>
+
+  <main id="mapa" aria-label="Mapa naučné stezky"></main>
+
+  <button id="tlacitko-poloha" class="tlacitko-poloha" aria-label="Kde jsem?">📍 Kde jsem?</button>
+
+  <aside id="panel" class="panel" aria-live="polite" hidden>
+    <button id="panel-zavrit" class="kulate panel-zavrit" aria-label="Zavřít">✕</button>
+    <div id="panel-obsah"></div>
+  </aside>
+
+  <div id="uvod" class="uvod">
+    <div class="uvod-karta">
+      <h2>🌿 Vítej!</h2>
+      <p id="uvod-text"></p>
+      <button id="uvod-zacit" class="velke-tlacitko">Začít</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="stanoviste.js"></script>
+  <script src="aplikace.js"></script>
+</body>
+</html>
