@@ -54,6 +54,9 @@ například `const TRASA = [[49.91, 17.83], [49.909, 17.829], ...];`.
 Když později něco změníš, nahraj upravený soubor znovu stejným způsobem (přepíše se).
 
 ## 5. QR kód
+- Hotové QR kódy na stránku <https://klariiisek.github.io/hvozdnice-app/> jsou ve složce `qr/`:
+  `qr_hvozdnice_k_tisku.png` (s nadpisem, na pracovní list), `qr_hvozdnice.png` a `qr_hvozdnice.svg`
+  (vektorový, pro plakát).
 - Adresu stránky vlož do libovolného generátoru QR kódů (např. <https://www.qr-code-generator.com>)
   a QR kód vytiskni na pracovní list.
 - **Tip:** každé stanoviště může mít vlastní QR kód. Stačí na konec adresy přidat `#` a číslo,
