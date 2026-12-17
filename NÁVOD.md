@@ -50,7 +50,7 @@ Když posuneš kolečko jinam, uprav i body trasy.
 
 Když později něco změníš, nahraj upravený soubor znovu stejným způsobem (přepíše se).
 
-**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=6` (na všech třech místech, například na `?v=7`).
+**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=7` (na všech třech místech, například na `?v=8`).
 Prohlížeče si pak stáhnou nové texty i fotky a neukážou staré.
 
 ## 5. QR kód

@@ -159,8 +159,12 @@ const STANOVISTE = [
       "i se zvířaty, která tu žijí.",
     ukol: "Porovnejte starou a novou tabuli. Co se změnilo? Vymyslete jedno pravidlo, jak se v rezervaci chovat.",
     kviz: {
-      otazka: "Co se v přírodní rezervaci smí?",
-      odpovedi: ["Trhat květiny a brát si je domů", "Chodit po cestě a tiše pozorovat přírodu", "Rozdělat si oheň v lese"],
+      otazka: "Najdeš v rezervaci krásnou květinu. Co je správně?",
+      odpovedi: [
+        "Utrhnu jen jednu a ostatní nechám",
+        "Vyfotím si ji a nechám ji růst",
+        "Vykopu ji i s kořenem a zasadím doma",
+      ],
       spravne: 1,
     },
     fotoDriv: { soubor: "fotky/01-driv.jpg", popisek: "Tabule naučné stezky – " + ZDROJ_BROZURA + ", s. 10" },
@@ -177,9 +181,13 @@ const STANOVISTE = [
       "Stromům to nevadí, mají rády vlhko. Díky vodě tu roste spousta rostlin a žije hodně zvířat.",
     ukol: "Sáhněte na zem. Je suchá, nebo vlhká? Najděte tři různé rostliny, které tu rostou.",
     kviz: {
-      otazka: "Jak se jmenuje les, který se občas zaplaví vodou z potoka?",
-      odpovedi: ["Lužní les", "Deštný prales", "Smrkový les na horách"],
-      spravne: 0,
+      otazka: "Proč lužnímu lesu prospívá, když se potok občas rozlije?",
+      odpovedi: [
+        "Voda odplaví staré stromy a udělá místo mladým",
+        "Voda zažene hmyz, který okusuje listy",
+        "Půda zůstane vlhká a stromy mají dost vody",
+      ],
+      spravne: 2,
     },
     fotoDriv: { soubor: "fotky/02-driv.jpg", popisek: "Les v rezervaci 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/02-dnes.jpg", popisek: "Lužní les dnes" },
@@ -194,12 +202,16 @@ const STANOVISTE = [
     text:
       "Rostou tu staré jilmy a mohutné duby. Některé jsou mnohem starší než vaši dědečkové a babičky. " +
       "Na stromech v rezervaci visí také ptačí budky. Zabydlel se v nich vzácný lejsek bělokrký. " +
-      "Je to malý černobílý ptáček s bílým límečkem kolem krku. Na zimu odlétá až do Afriky.",
+      "Je to malý černobílý ptáček s bílým límečkem kolem krku. Živí se hlavně hmyzem a na zimu odlétá až do Afriky.",
     ukol: "Obejměte nejtlustší strom, který najdete. Kolik dětí ho dokáže obejmout? Rozhlédněte se: vidíte někde budku?",
     kviz: {
-      otazka: "Který vzácný ptáček hnízdí v budkách v rezervaci Hvozdnice?",
-      odpovedi: ["Tučňák", "Lejsek bělokrký", "Papoušek"],
-      spravne: 1,
+      otazka: "Proč lejsek bělokrký na zimu odlétá?",
+      odpovedi: [
+        "V zimě by tu nenašel dost hmyzu",
+        "V Africe si staví hnízdo a vychovává mláďata",
+        "V zimě mu budku obsadí jiní ptáci",
+      ],
+      spravne: 0,
     },
     fotoDriv: { soubor: "fotky/03-driv.jpg", popisek: "Budka na stromě – " + ZDROJ_BROZURA + ", s. 27" },
     fotoDnes: { soubor: "fotky/03-dnes.jpg", popisek: "Ptačí budka na stromě dnes" },
@@ -216,9 +228,13 @@ const STANOVISTE = [
       "které rostou z jednoho místa. Les se tak umí obnovit sám.",
     ukol: "Najděte strom, který má u země mladé větvičky nebo několik kmenů z jednoho místa. Kolik kmenů napočítáte?",
     kviz: {
-      otazka: "Co může vyrůst z pařezu jilmu?",
-      odpovedi: ["Nic, strom už nikdy neporoste", "Houpačka", "Nové větvičky, ze kterých může být zase strom"],
-      spravne: 2,
+      otazka: "Co jsou výmladky?",
+      odpovedi: [
+        "Mladé stromky, které vyrostly ze semínek",
+        "Nové větvičky, které vyrostly z pařezu",
+        "Suché větve, které ze stromu spadly",
+      ],
+      spravne: 1,
     },
     fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Jilmy, které znovu vyrostly z pařezů, 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Strom s mladými výhonky u země dnes" },
@@ -235,8 +251,12 @@ const STANOVISTE = [
       "Potok sem přináší bahno, a tak lidé na jaře koryto čistí, aby mokřad nezarostl.",
     ukol: "Porovnejte staré fotky s dnešní. Kde všude vidíte vodu? Proč tady lidé museli vyhrabat bahno?",
     kviz: {
-      otazka: "Co je mokřad?",
-      odpovedi: ["Místo, kde je pořád mokro a žije tu hodně zvířat", "Písečná pláž", "Parkoviště pro auta"],
+      otazka: "Co by se stalo, kdyby lidé koryto od bahna nečistili?",
+      odpovedi: [
+        "Mokřad by postupně zarostl",
+        "Rybník by se zvětšil a zaplavil les",
+        "Voda by byla čistší a žab by přibylo",
+      ],
       spravne: 0,
     },
     fotoDriv: { soubor: "fotky/05-driv.jpg", popisek: "Přítok Jankova rybníka: nahoře vpravo zarostlá část mokřadu, dole jarní čištění koryta – Inventarizační průzkum obratlovců PR Hvozdnice, s. 15" },
@@ -255,9 +275,13 @@ const STANOVISTE = [
       "živočichů. Říká se jim zkameněliny.",
     ukol: "Prohlédněte si skálu. Vidíte, že je poskládaná z vrstev jako dort? Spočítejte, kolik vrstev najdete.",
     kviz: {
-      otazka: "Co se dá najít v kamenech tohoto lomu?",
-      odpovedi: ["Zkameněliny mořských živočichů", "Kosti dinosaurů", "Kousky plastových lahví"],
-      spravne: 0,
+      otazka: "Podle čeho vědci poznali, že tu kdysi bylo moře?",
+      odpovedi: [
+        "V lomu je dodnes slaná voda",
+        "Skála má podobnou barvu jako mořské dno",
+        "V kamenech jsou otisky mořských živočichů",
+      ],
+      spravne: 2,
     },
     fotoDriv: { soubor: "fotky/06-driv.jpg", popisek: "Lom u rybníka Hvozdnice – " + ZDROJ_BROZURA + ", s. 15" },
     fotoDnes: { soubor: "fotky/06-dnes.jpg", popisek: "Lom dnes" },
@@ -275,8 +299,12 @@ const STANOVISTE = [
       "celá zelená. Dělají to drobné řasy a rostlinky, kterých ve vodě vyroste obrovské množství.",
     ukol: "Jakou barvu má voda na starší fotce a jakou dnes? Proč asi? Pak nakreslete zvíře, které by u rybníka mohlo bydlet.",
     kviz: {
-      otazka: "Proč je rákosí u rybníka důležité?",
-      odpovedi: ["Roste z něj chleba", "Zvířata se v něm schovávají a žáby tu kladou vajíčka", "Rybník bez něj vyteče"],
+      otazka: "Proč bývá voda v rybníku v létě zelená?",
+      odpovedi: [
+        "Obarví ji listí, které do ní spadne",
+        "Vyroste v ní spousta řas a drobných rostlinek",
+        "Rybáři do ní sypou zelené krmivo pro ryby",
+      ],
       spravne: 1,
     },
     fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Rybník Vrbovec 22. 8. 2012, fotka z místního šetření" },
@@ -294,9 +322,13 @@ const STANOVISTE = [
       "Žáby zimu prospí, některé v bahně na dně a jiné schované na souši. Led je pro ně jako střecha.",
     ukol: "Porovnejte obě fotky. Která je z léta a která ze zimy? Podle čeho jste to poznali? Pozor, na led nikdy nevstupujte!",
     kviz: {
-      otazka: "Kde jsou ryby, když rybník v zimě zamrzne?",
-      odpovedi: ["Odletí do teplých krajin", "Odpočívají u dna pod ledem", "Schovají se v lese pod listím"],
-      spravne: 1,
+      otazka: "Díky čemu ryby přežijí zimu v zamrzlém rybníku?",
+      odpovedi: [
+        "Voda u dna nezamrzne",
+        "Led vodu pod sebou ohřívá",
+        "Na zimu se zahrabou do břehu",
+      ],
+      spravne: 0,
     },
     fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
     fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
@@ -315,9 +347,13 @@ const STANOVISTE = [
       "a krajina díky tomu déle udrží vodu.",
     ukol: "Porovnejte starou a novou fotku potoka. Najděte, co mají stejné a co jiné. Pak prstem do vzduchu nakreslete, jak se potok vine.",
     kviz: {
-      otazka: "Jak se říká zákrutám potoka?",
-      odpovedi: ["Meandry", "Vodopády", "Mosty"],
-      spravne: 0,
+      otazka: "Co dělá voda v zákrutě potoka?",
+      odpovedi: [
+        "Odnáší břeh na obou stranách stejně",
+        "Na obou stranách ukládá písek a kamínky",
+        "Na jedné straně břeh odnáší a na druhé ukládá písek",
+      ],
+      spravne: 2,
     },
     fotoDriv: { soubor: "fotky/09-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/09-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
@@ -334,9 +370,13 @@ const STANOVISTE = [
       "Čistá voda je domovem ryb, hmyzu a dalších drobných živočichů.",
     ukol: "Na dnešní fotce najděte věc, která do potoka nepatří. Pak hoďte do vody list a pozorujte, kam ho proud odnese.",
     kviz: {
-      otazka: "Proč do potoka nesmíme házet odpadky?",
-      odpovedi: ["Protože by se potok rozzlobil", "Protože by voda byla moc rychlá", "Protože by voda byla špinavá a zvířatům by škodila"],
-      spravne: 2,
+      otazka: "Někdo vylije do potoka špinavou vodu. Komu to může uškodit?",
+      odpovedi: [
+        "Jen rybám přímo v tom místě",
+        "I zvířatům v rybnících a mokřadech, kam voda teče",
+        "Nikomu, potok špínu hned odnese pryč",
+      ],
+      spravne: 1,
     },
     fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Potok Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
@@ -353,8 +393,12 @@ const STANOVISTE = [
       "Říkají nám: tady je příroda chráněná, chovej se tu ohleduplně.",
     ukol: "Na dnešní fotce najděte lva a dva červené pruhy. Všimli jste si jich i cestou? Povězte si, co se vám na stezce líbilo nejvíc.",
     kviz: {
-      otazka: "Čím je na stromech označená hranice rezervace?",
-      odpovedi: ["Modrou hvězdou", "Žlutým kolečkem", "Dvěma červenými pruhy"],
+      otazka: "Na stromě vidíš dva červené pruhy nad sebou. Co znamenají?",
+      odpovedi: [
+        "Strom je nemocný a bude se kácet",
+        "Vede tudy červená turistická značka",
+        "Je tu hranice chráněného území",
+      ],
       spravne: 2,
     },
     fotoDriv: { soubor: "fotky/11-driv.jpg", popisek: "Archivní fotka z rezervace Hvozdnice" },
