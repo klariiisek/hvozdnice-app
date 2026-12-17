@@ -60,7 +60,7 @@ Když později něco změníš, nahraj upravený soubor znovu stejným způsobem
   například `https://tvoje-jmeno.github.io/hvozdnice/#5`. Otevře se rovnou stanoviště 5.
 
 ## Co aplikace umí
-- Barevná kolečka s čísly. Barva podle tématu: fialová úvod, hnědá kameny, modrá voda, zelená les.
+- Barevná kolečka s čísly. Barva podle tématu: fialová úvod a závěr, hnědá kameny, modrá voda, zelená les.
 - Po kliknutí se otevře panel s textem, úkolem a fotkami. Mezi nimi se přepíná tlačítky **Dřív / Dnes**.
 - U každého stanoviště je **kvíz** se třemi odpověďmi. Špatná odpověď se přeškrtne,
   po správné se na kolečku v mapě objeví zelená fajfka.

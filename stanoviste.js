@@ -206,18 +206,20 @@ const STANOVISTE = [
   },
   {
     cislo: 4,
-    nazev: "Rybník Hvozdnice",
-    kde: "U rybníka Hvozdnice",
+    nazev: "Klikatý potok",
+    kde: "U rybníka, kousek od potoka Hvozdnice",
     kategorie: "Voda",
     poloha: [49.90920, 17.84346],
     text:
-      "Rybník lidé vybudovali, aby v něm chovali ryby. Dnes je domovem také pro žáby, vážky " +
-      "a vodní ptáky.",
-    ukol: "Buďte chvíli potichu a poslouchejte. Kolik různých zvuků zvířat uslyšíte?",
+      "Potok Hvozdnice se vine krajinou jako had. Jeho zákrutům se říká meandry. " +
+      "V zákrutě voda na jedné straně břeh odnáší a na druhé ukládá písek a kamínky. " +
+      "Potok tak pomalu mění svou cestu. Klikatý potok také teče pomaleji než rovný " +
+      "a krajina díky tomu déle udrží vodu.",
+    ukol: "Porovnejte starou a novou fotku potoka. Najděte, co mají stejné a co jiné. Pak prstem do vzduchu nakreslete, jak se potok vine.",
     kviz: {
-      otazka: "Kdo dnes bydlí u rybníka?",
-      odpovedi: ["Velbloudi a lvi", "Nikdo, rybník je prázdný", "Žáby, vážky a vodní ptáci"],
-      spravne: 2,
+      otazka: "Jak se říká zákrutám potoka?",
+      odpovedi: ["Meandry", "Vodopády", "Mosty"],
+      spravne: 0,
     },
     fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
@@ -263,17 +265,18 @@ const STANOVISTE = [
   },
   {
     cislo: 7,
-    nazev: "Kameny, které přinesl ledovec",
-    kde: "U hráze rybníka Vrbovec",
-    kategorie: "Kameny a krajina",
+    nazev: "Rybník v létě a v zimě",
+    kde: "U rybníka Vrbovec",
+    kategorie: "Voda",
     poloha: [49.90579, 17.83805],
     text:
-      "V dobách ledových sem ze severu, až ze Skandinávie, dorazil obrovský ledovec. Přinesl " +
-      "s sebou kameny, písek a jíl. Když roztál, kameny tu zůstaly. Potok je dnes vymývá z břehu.",
-    ukol: "Najděte na břehu nebo v potoce oblý kámen. Proč myslíte, že nemá ostré hrany?",
+      "V létě je u rybníka živo: kvákají žáby, létají vážky a ve vodě plavou ryby. V zimě rybník " +
+      "zamrzne a vypadá, že v něm nikdo není. Ryby ale odpočívají u dna, kde voda nezamrzá. " +
+      "Žáby zimu prospí, některé v bahně na dně a jiné schované na souši. Led je pro ně jako střecha.",
+    ukol: "Porovnejte obě fotky. Která je z léta a která ze zimy? Podle čeho jste to poznali? Pozor, na led nikdy nevstupujte!",
     kviz: {
-      otazka: "Kdo sem kdysi přinesl velké oblé kameny?",
-      odpovedi: ["Nákladní auta", "Obrovský ledovec", "Obři z pohádky"],
+      otazka: "Kde jsou ryby, když rybník v zimě zamrzne?",
+      odpovedi: ["Odletí do teplých krajin", "Odpočívají u dna pod ledem", "Schovají se v lese pod listím"],
       spravne: 1,
     },
     fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
@@ -320,18 +323,19 @@ const STANOVISTE = [
   },
   {
     cislo: 10,
-    nazev: "Klikatý potok",
+    nazev: "Jak poznáš rezervaci?",
     kde: "Cestou zpátky do Slavkova",
-    kategorie: "Voda",
+    kategorie: "Úvod",
     poloha: [49.90948, 17.83651],
     text:
-      "Hvozdnice se tu vine krajinou jako had. Těmto zákrutům se říká meandry. Klikatý potok teče " +
-      "pomaleji, a krajina proto déle udrží vodu. To je důležité, když dlouho neprší.",
-    ukol: "Spočítejte, kolik zákrut potoka odsud vidíte. Kde teče voda rychleji, v zákrutě, nebo na rovném úseku?",
+      "Tvoje cesta rezervací končí. Víš, jak poznat, kde rezervace začíná? Stojí tam cedule se lvem, " +
+      "který je ve státním znaku. Na stromech kolem hranice jsou namalované dva červené pruhy. " +
+      "Říkají nám: tady je příroda chráněná, chovej se tu ohleduplně.",
+    ukol: "Na dnešní fotce najděte lva a dva červené pruhy. Všimli jste si jich i cestou? Povězte si, co se vám na stezce líbilo nejvíc.",
     kviz: {
-      otazka: "Jak se říká zákrutám potoka?",
-      odpovedi: ["Meandry", "Vodopády", "Mosty"],
-      spravne: 0,
+      otazka: "Čím je na stromech označená hranice rezervace?",
+      odpovedi: ["Modrou hvězdou", "Žlutým kolečkem", "Dvěma červenými pruhy"],
+      spravne: 2,
     },
     fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Archivní fotka z rezervace Hvozdnice" },
     fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Cedule přírodní rezervace dnes" },
