@@ -1,8 +1,8 @@
 /*
   DATA APLIKACE – tady se mění všechno, co děti uvidí.
   ----------------------------------------------------
-  • poloha: [zeměpisná šířka, zeměpisná délka]. Polohy jsou podle skutečných
-    tabulí naučné stezky v OpenStreetMap. Doladit je můžeš v režimu úprav:
+  • poloha: [zeměpisná šířka, zeměpisná délka]. Polohy jsou podle
+    zadaných souřadnic (17. 12. 2026). Doladit je můžeš v režimu úprav:
     na konec adresy připiš ?upravy a přetáhni kolečko.
   • tabule: číslo tabule naučné stezky v terénu (děti se podle něj orientují).
   • fotky: soubory dej do složky "fotky". Když fotka chybí, aplikace ukáže
@@ -29,25 +29,118 @@ const KATEGORIE = {
   "Zvířata a les":    { barva: "#2e8b57" },
 };
 
-/* Čára naučné stezky: body [šířka, délka] popořadě.
-   Vede přes tabule 1–9 a zpátky přes tabule 12–15 ke Slavkovu.
-   Mezi tabulemi je to jen rovná čára. Přesněji po cestě ji můžeš
-   doplnit body naklikanými v režimu úprav. */
+/* Čára stezky: body [šířka, délka] popořadě. Vede po skutečných cestách
+   a pěšinách z OpenStreetMap: 1 až 9, stejnou cestou zpátky k 6 a přes 10 do Slavkova. */
 const TRASA = [
-  [49.91640, 17.84765], // tabule 1  Vítejte na Hvozdnici
-  [49.91371, 17.84571], // tabule 2  Lužní les
-  [49.91164, 17.84353], // tabule 3  Staré jilmy
-  [49.90893, 17.84500], // tabule 4  Rybník Hvozdnice
-  [49.90840, 17.83949], // tabule 5  Odkryté dno prvohorního moře
-  [49.90802, 17.83815], // tabule 6  Rybník Vrbovec
-  [49.90450, 17.83356], // tabule 7  Jankův rybník
-  [49.90335, 17.83478], // tabule 8  Štěrky z doby ledové
-  [49.90094, 17.83096], // tabule 9  Řeka Hvozdnice
-  [49.90694, 17.84323], // tabule 12 Čedičové bloky
-  [49.90787, 17.84508], // tabule 13 Pískovna
-  [49.91013, 17.84599], // tabule 14 Meandry
-  [49.91327, 17.84660], // tabule 15 Nashledanou Hvozdnice
-  [49.91640, 17.84765], // zpět u tabule 1
+  // ke stanovišti 2
+  [49.91644, 17.84781],
+  [49.91647, 17.84779],
+  [49.91639, 17.84757],
+  [49.91536, 17.84704],
+  [49.91500, 17.84665],
+  // ke stanovišti 3
+  [49.91480, 17.84644],
+  [49.91463, 17.84625],
+  [49.91382, 17.84564],
+  [49.91370, 17.84558],
+  [49.91295, 17.84501],
+  [49.91222, 17.84406],
+  // ohyb lesem
+  [49.91192, 17.84367],
+  [49.91190, 17.84364],
+  [49.91151, 17.84281],
+  [49.91130, 17.84169],
+  [49.91117, 17.84175],
+  // ke stanovišti 4
+  [49.91062, 17.84201],
+  [49.90992, 17.84254],
+  [49.90959, 17.84264],
+  [49.90975, 17.84279],
+  [49.90950, 17.84325],
+  [49.90936, 17.84333],
+  [49.90919, 17.84344],
+  // ke stanovišti 5
+  [49.90936, 17.84333],
+  [49.90950, 17.84325],
+  [49.90975, 17.84279],
+  [49.90959, 17.84264],
+  [49.90936, 17.84269],
+  [49.90905, 17.84265],
+  [49.90873, 17.84243],
+  [49.90841, 17.84208],
+  [49.90828, 17.84177],
+  [49.90822, 17.84143],
+  [49.90815, 17.84067],
+  [49.90837, 17.83953],
+  // ke stanovišti 6
+  [49.90847, 17.83901],
+  [49.90848, 17.83886],
+  [49.90841, 17.83802],
+  [49.90835, 17.83797],
+  [49.90823, 17.83804],
+  // ke stanovišti 7
+  [49.90740, 17.83854],
+  [49.90713, 17.83857],
+  [49.90660, 17.83845],
+  [49.90627, 17.83831],
+  [49.90581, 17.83798],
+  // ke stanovišti 8
+  [49.90577, 17.83794],
+  [49.90543, 17.83765],
+  [49.90499, 17.83709],
+  [49.90484, 17.83681],
+  [49.90475, 17.83640],
+  [49.90449, 17.83358],
+  [49.90444, 17.83358],
+  // ke stanovišti 9
+  [49.90347, 17.83346],
+  [49.90325, 17.83323],
+  [49.90299, 17.83291],
+  [49.90278, 17.83282],
+  [49.90221, 17.83216],
+  [49.90123, 17.83158],
+  [49.90093, 17.83087],
+  // ke stanovišti 8
+  [49.90123, 17.83158],
+  [49.90221, 17.83216],
+  [49.90278, 17.83282],
+  [49.90299, 17.83291],
+  [49.90325, 17.83323],
+  [49.90347, 17.83346],
+  [49.90444, 17.83358],
+  // ke stanovišti 7
+  [49.90449, 17.83358],
+  [49.90475, 17.83640],
+  [49.90484, 17.83681],
+  [49.90499, 17.83709],
+  [49.90543, 17.83765],
+  [49.90577, 17.83794],
+  [49.90581, 17.83798],
+  // ke stanovišti 6
+  [49.90627, 17.83831],
+  [49.90660, 17.83845],
+  [49.90713, 17.83857],
+  [49.90740, 17.83854],
+  [49.90823, 17.83804],
+  // ke stanovišti 10
+  [49.90835, 17.83797],
+  [49.90843, 17.83782],
+  [49.90902, 17.83712],
+  [49.90933, 17.83662],
+  [49.90946, 17.83647],
+  // konec u ulice směrem k centru Slavkova
+  [49.90955, 17.83635],
+  [49.90975, 17.83608],
+  [49.90980, 17.83603],
+  [49.90987, 17.83598],
+  [49.91006, 17.83585],
+  [49.91077, 17.83551],
+  [49.91123, 17.83546],
+  [49.91295, 17.83494],
+  [49.91490, 17.83440],
+  [49.91539, 17.83432],
+  [49.91628, 17.83406],
+  [49.91685, 17.83391],
 ];
 
 const ZDROJ_BROZURA = "Brožura o naučné stezce Hvozdnice (asi 1989)";
@@ -59,7 +152,7 @@ const STANOVISTE = [
     nazev: "Vítejte v rezervaci!",
     kde: "Začátek stezky u železniční zastávky Slavkov u Opavy",
     kategorie: "Úvod",
-    poloha: [49.91640, 17.84765],
+    poloha: [49.91643, 17.84778],
     text:
       "Vstupujete do přírodní rezervace Hvozdnice. Rezervace je místo, kde příroda může žít po svém. " +
       "Lidé tu nesmějí nic ničit, trhat ani odnášet. Rezervace chrání potok, rybníky a starý les " +
@@ -75,11 +168,10 @@ const STANOVISTE = [
   },
   {
     cislo: 2,
-    tabule: 2,
     nazev: "Les, který se nebojí vody",
     kde: "Lužní les u potoka",
     kategorie: "Zvířata a les",
-    poloha: [49.91371, 17.84571],
+    poloha: [49.91500, 17.84665],
     text:
       "Les kolem potoka se jmenuje lužní les. Když hodně prší, potok se rozlije a les zaplaví. " +
       "Stromům to nevadí, mají rády vlhko. Díky vodě tu roste spousta rostlin a žije hodně zvířat.",
@@ -89,7 +181,7 @@ const STANOVISTE = [
       odpovedi: ["Lužní les", "Deštný prales", "Smrkový les na horách"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "", popisek: "Archivní fotka lužního lesa zatím chybí" },
+    fotoDriv: { soubor: "fotky/02-driv.jpg", popisek: "Les v rezervaci 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/02-dnes.jpg", popisek: "Lužní les dnes" },
   },
   {
@@ -98,7 +190,7 @@ const STANOVISTE = [
     nazev: "Staré stromy a ptačí domečky",
     kde: "Staré jilmy a duby",
     kategorie: "Zvířata a les",
-    poloha: [49.91164, 17.84353],
+    poloha: [49.91218, 17.84414],
     text:
       "Rostou tu staré jilmy a mohutné duby. Některé jsou mnohem starší než vaši dědečkové a babičky. " +
       "Na stromech v rezervaci visí také ptačí budky. Zabydlel se v nich vzácný lejsek bělokrký. " +
@@ -110,15 +202,14 @@ const STANOVISTE = [
       spravne: 1,
     },
     fotoDriv: { soubor: "fotky/03-driv.jpg", popisek: "Budka na stromě – " + ZDROJ_BROZURA + ", s. 27" },
-    fotoDnes: { soubor: "fotky/03-dnes.jpg", popisek: "Staré stromy dnes" },
+    fotoDnes: { soubor: "fotky/03-dnes.jpg", popisek: "Ptačí budka na stromě dnes" },
   },
   {
     cislo: 4,
-    tabule: 4,
     nazev: "Rybník Hvozdnice",
     kde: "U rybníka Hvozdnice",
     kategorie: "Voda",
-    poloha: [49.90893, 17.84500],
+    poloha: [49.90920, 17.84346],
     text:
       "Rybník lidé vybudovali, aby v něm chovali ryby. Dnes je domovem také pro žáby, vážky " +
       "a vodní ptáky.",
@@ -128,8 +219,8 @@ const STANOVISTE = [
       odpovedi: ["Velbloudi a lvi", "Nikdo, rybník je prázdný", "Žáby, vážky a vodní ptáci"],
       spravne: 2,
     },
-    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Mapka rezervace (R.H. = rybník Hvozdnice) – " + ZDROJ_BROZURA },
-    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Rybník Hvozdnice dnes" },
+    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
+    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
   },
   {
     cislo: 5,
@@ -137,7 +228,7 @@ const STANOVISTE = [
     nazev: "Kameny z dávného moře",
     kde: "Lom – odkryté dno prvohorního moře",
     kategorie: "Kameny a krajina",
-    poloha: [49.90840, 17.83949],
+    poloha: [49.90851, 17.83960],
     text:
       "Před více než 300 miliony let tu nebyl les, ale moře. Na dně se usazoval písek a bahno " +
       "a z nich postupně vznikl kámen. Ve skále se dají najít otisky mušlí a dalších mořských " +
@@ -157,7 +248,7 @@ const STANOVISTE = [
     nazev: "Rybník Vrbovec a rákosí",
     kde: "Břeh rybníka Vrbovec",
     kategorie: "Voda",
-    poloha: [49.90802, 17.83815],
+    poloha: [49.90824, 17.83808],
     text:
       "V rákosí u břehu se skrývají ptáci a kladou se tu žabí vajíčka. Okolí rybníků obývá " +
       "mnoho druhů ptáků.",
@@ -172,11 +263,29 @@ const STANOVISTE = [
   },
   {
     cislo: 7,
+    nazev: "Kameny, které přinesl ledovec",
+    kde: "U hráze rybníka Vrbovec",
+    kategorie: "Kameny a krajina",
+    poloha: [49.90579, 17.83805],
+    text:
+      "V dobách ledových sem ze severu, až ze Skandinávie, dorazil obrovský ledovec. Přinesl " +
+      "s sebou kameny, písek a jíl. Když roztál, kameny tu zůstaly. Potok je dnes vymývá z břehu.",
+    ukol: "Najděte na břehu nebo v potoce oblý kámen. Proč myslíte, že nemá ostré hrany?",
+    kviz: {
+      otazka: "Kdo sem kdysi přinesl velké oblé kameny?",
+      odpovedi: ["Nákladní auta", "Obrovský ledovec", "Obři z pohádky"],
+      spravne: 1,
+    },
+    fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
+    fotoDnes: { soubor: "fotky/07-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
+  },
+  {
+    cislo: 8,
     tabule: 7,
     nazev: "Jankův rybník a mokřad",
     kde: "Mokřad u Jankova rybníka",
     kategorie: "Voda",
-    poloha: [49.90450, 17.83356],
+    poloha: [49.90444, 17.83355],
     text:
       "U Jankova rybníka je mokřad. Je to místo, kde je skoro pořád mokro, jako v bažině. " +
       "Patří k nejcennějším částem rezervace, protože tu žijí žáby, čolci a vážky. " +
@@ -187,27 +296,8 @@ const STANOVISTE = [
       odpovedi: ["Místo, kde je pořád mokro a žije tu hodně zvířat", "Písečná pláž", "Parkoviště pro auta"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Mapa lesa a rybníků ve SPR Hvozdnice, stav k 1. 1. 1978 (KSSPPOP Ostrava)" },
-    fotoDnes: { soubor: "fotky/07-dnes.jpg", popisek: "Jankův rybník dnes" },
-  },
-  {
-    cislo: 8,
-    tabule: 8,
-    nazev: "Kameny, které přinesl ledovec",
-    kde: "Štěrky a písky z doby ledové",
-    kategorie: "Kameny a krajina",
-    poloha: [49.90335, 17.83478],
-    text:
-      "V dobách ledových sem ze severu, až ze Skandinávie, dorazil obrovský ledovec. Přinesl " +
-      "s sebou kameny, písek a jíl. Když roztál, kameny tu zůstaly. Potok je dnes vymývá z břehu.",
-    ukol: "Najděte na břehu nebo v potoce oblý kámen. Proč myslíte, že nemá ostré hrany?",
-    kviz: {
-      otazka: "Kdo sem kdysi přinesl velké oblé kameny?",
-      odpovedi: ["Nákladní auta", "Obrovský ledovec", "Obři z pohádky"],
-      spravne: 1,
-    },
-    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Morénové uloženiny na břehu Hvozdnice – " + ZDROJ_BROZURA + ", s. 23" },
-    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Břeh Hvozdnice dnes" },
+    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Mapa lesa a rybníků ve SPR Hvozdnice, stav k 1. 1. 1978 (KSSPPOP Ostrava)" },
+    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Jankův rybník dnes" },
   },
   {
     cislo: 9,
@@ -215,7 +305,7 @@ const STANOVISTE = [
     nazev: "Potok Hvozdnice",
     kde: "U potoka Hvozdnice",
     kategorie: "Voda",
-    poloha: [49.90094, 17.83096],
+    poloha: [49.90103, 17.83076],
     text:
       "Potok Hvozdnice dal jméno celé rezervaci. Jeho voda napájí rybníky, mokřady i lužní les. " +
       "Čistá voda je domovem ryb, hmyzu a dalších drobných živočichů.",
@@ -230,11 +320,10 @@ const STANOVISTE = [
   },
   {
     cislo: 10,
-    tabule: 14,
     nazev: "Klikatý potok",
-    kde: "Meandry potoka Hvozdnice (cestou zpátky)",
+    kde: "Cestou zpátky do Slavkova",
     kategorie: "Voda",
-    poloha: [49.91013, 17.84599],
+    poloha: [49.90948, 17.83651],
     text:
       "Hvozdnice se tu vine krajinou jako had. Těmto zákrutům se říká meandry. Klikatý potok teče " +
       "pomaleji, a krajina proto déle udrží vodu. To je důležité, když dlouho neprší.",
@@ -244,7 +333,7 @@ const STANOVISTE = [
       odpovedi: ["Meandry", "Vodopády", "Mosty"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Mapka č. 1 – hranice rezervace a koryto Hvozdnice" },
-    fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Meandry dnes" },
+    fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Archivní fotka z rezervace Hvozdnice" },
+    fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Cedule přírodní rezervace dnes" },
   },
 ];
