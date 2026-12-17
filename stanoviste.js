@@ -30,7 +30,7 @@ const KATEGORIE = {
 };
 
 /* Čára stezky: body [šířka, délka] popořadě. Vede po skutečných cestách
-   a pěšinách z OpenStreetMap: 1 až 9, stejnou cestou zpátky k 6 a přes 10 do Slavkova. */
+   a pěšinách z OpenStreetMap: 1 až 10, stejnou cestou zpátky k 7 a přes 11 do Slavkova. */
 const TRASA = [
   // ke stanovišti 2
   [49.91644, 17.84781],
@@ -45,13 +45,13 @@ const TRASA = [
   [49.91370, 17.84558],
   [49.91295, 17.84501],
   [49.91222, 17.84406],
-  // ohyb lesem
+  // ke stanovišti 4
   [49.91192, 17.84367],
   [49.91190, 17.84364],
   [49.91151, 17.84281],
+  [49.91134, 17.84189],
+  // ke stanovišti 5
   [49.91130, 17.84169],
-  [49.91117, 17.84175],
-  // ke stanovišti 4
   [49.91062, 17.84201],
   [49.90992, 17.84254],
   [49.90959, 17.84264],
@@ -59,7 +59,7 @@ const TRASA = [
   [49.90950, 17.84325],
   [49.90936, 17.84333],
   [49.90919, 17.84344],
-  // ke stanovišti 5
+  // ke stanovišti 6
   [49.90936, 17.84333],
   [49.90950, 17.84325],
   [49.90975, 17.84279],
@@ -72,19 +72,19 @@ const TRASA = [
   [49.90822, 17.84143],
   [49.90815, 17.84067],
   [49.90837, 17.83953],
-  // ke stanovišti 6
+  // ke stanovišti 7
   [49.90847, 17.83901],
   [49.90848, 17.83886],
   [49.90841, 17.83802],
   [49.90835, 17.83797],
   [49.90823, 17.83804],
-  // ke stanovišti 7
+  // ke stanovišti 8
   [49.90740, 17.83854],
   [49.90713, 17.83857],
   [49.90660, 17.83845],
   [49.90627, 17.83831],
   [49.90581, 17.83798],
-  // ke stanovišti 8
+  // ke stanovišti 9
   [49.90577, 17.83794],
   [49.90543, 17.83765],
   [49.90499, 17.83709],
@@ -92,7 +92,7 @@ const TRASA = [
   [49.90475, 17.83640],
   [49.90449, 17.83358],
   [49.90444, 17.83358],
-  // ke stanovišti 9
+  // ke stanovišti 10
   [49.90347, 17.83346],
   [49.90325, 17.83323],
   [49.90299, 17.83291],
@@ -100,7 +100,7 @@ const TRASA = [
   [49.90221, 17.83216],
   [49.90123, 17.83158],
   [49.90093, 17.83087],
-  // ke stanovišti 8
+  // ke stanovišti 9
   [49.90123, 17.83158],
   [49.90221, 17.83216],
   [49.90278, 17.83282],
@@ -108,7 +108,7 @@ const TRASA = [
   [49.90325, 17.83323],
   [49.90347, 17.83346],
   [49.90444, 17.83358],
-  // ke stanovišti 7
+  // ke stanovišti 8
   [49.90449, 17.83358],
   [49.90475, 17.83640],
   [49.90484, 17.83681],
@@ -116,13 +116,13 @@ const TRASA = [
   [49.90543, 17.83765],
   [49.90577, 17.83794],
   [49.90581, 17.83798],
-  // ke stanovišti 6
+  // ke stanovišti 7
   [49.90627, 17.83831],
   [49.90660, 17.83845],
   [49.90713, 17.83857],
   [49.90740, 17.83854],
   [49.90823, 17.83804],
-  // ke stanovišti 10
+  // ke stanovišti 11
   [49.90835, 17.83797],
   [49.90843, 17.83782],
   [49.90902, 17.83712],
@@ -206,6 +206,25 @@ const STANOVISTE = [
   },
   {
     cislo: 4,
+    nazev: "Strom, který se nevzdává",
+    kde: "V lese za starými jilmy",
+    kategorie: "Zvířata a les",
+    poloha: [49.91133, 17.84189],
+    text:
+      "Když jilm pokácíme, nemusí to být jeho konec. Z pařezu mu vyrostou nové větvičky, kterým se říká " +
+      "výmladky. Po mnoha letech z nich mohou být velké stromy. Proto někdy vidíme několik kmenů, " +
+      "které rostou z jednoho místa. Les se tak umí obnovit sám.",
+    ukol: "Najděte strom, který má u země mladé větvičky nebo několik kmenů z jednoho místa. Kolik kmenů napočítáte?",
+    kviz: {
+      otazka: "Co může vyrůst z pařezu jilmu?",
+      odpovedi: ["Nic, strom už nikdy neporoste", "Houpačka", "Nové větvičky, ze kterých může být zase strom"],
+      spravne: 2,
+    },
+    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Jilmy, které znovu vyrostly z pařezů, 10. 6. 1986, foto: Ing. Balhar" },
+    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Strom s mladými výhonky u země dnes" },
+  },
+  {
+    cislo: 5,
     nazev: "Mokřad u Jankova rybníka",
     kde: "U Jankova rybníka",
     kategorie: "Voda",
@@ -220,11 +239,11 @@ const STANOVISTE = [
       odpovedi: ["Místo, kde je pořád mokro a žije tu hodně zvířat", "Písečná pláž", "Parkoviště pro auta"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Přítok Jankova rybníka: nahoře vpravo zarostlá část mokřadu, dole jarní čištění koryta – Inventarizační průzkum obratlovců PR Hvozdnice, s. 15" },
-    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Mokřad dnes" },
+    fotoDriv: { soubor: "fotky/05-driv.jpg", popisek: "Přítok Jankova rybníka: nahoře vpravo zarostlá část mokřadu, dole jarní čištění koryta – Inventarizační průzkum obratlovců PR Hvozdnice, s. 15" },
+    fotoDnes: { soubor: "fotky/05-dnes.jpg", popisek: "Mokřad dnes" },
   },
   {
-    cislo: 5,
+    cislo: 6,
     tabule: 5,
     nazev: "Kameny z dávného moře",
     kde: "Lom – odkryté dno prvohorního moře",
@@ -240,11 +259,11 @@ const STANOVISTE = [
       odpovedi: ["Zkameněliny mořských živočichů", "Kosti dinosaurů", "Kousky plastových lahví"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/05-driv.jpg", popisek: "Lom u rybníka Hvozdnice – " + ZDROJ_BROZURA + ", s. 15" },
-    fotoDnes: { soubor: "fotky/05-dnes.jpg", popisek: "Lom dnes" },
+    fotoDriv: { soubor: "fotky/06-driv.jpg", popisek: "Lom u rybníka Hvozdnice – " + ZDROJ_BROZURA + ", s. 15" },
+    fotoDnes: { soubor: "fotky/06-dnes.jpg", popisek: "Lom dnes" },
   },
   {
-    cislo: 6,
+    cislo: 7,
     tabule: 6,
     nazev: "Rybník Vrbovec",
     kde: "Břeh rybníka Vrbovec",
@@ -260,11 +279,11 @@ const STANOVISTE = [
       odpovedi: ["Roste z něj chleba", "Zvířata se v něm schovávají a žáby tu kladou vajíčka", "Rybník bez něj vyteče"],
       spravne: 1,
     },
-    fotoDriv: { soubor: "fotky/06-driv.jpg", popisek: "Rybník Vrbovec 22. 8. 2012, fotka z místního šetření" },
-    fotoDnes: { soubor: "fotky/06-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
+    fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Rybník Vrbovec 22. 8. 2012, fotka z místního šetření" },
+    fotoDnes: { soubor: "fotky/07-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
   },
   {
-    cislo: 7,
+    cislo: 8,
     nazev: "Rybník v létě a v zimě",
     kde: "U rybníka Vrbovec",
     kategorie: "Voda",
@@ -279,11 +298,11 @@ const STANOVISTE = [
       odpovedi: ["Odletí do teplých krajin", "Odpočívají u dna pod ledem", "Schovají se v lese pod listím"],
       spravne: 1,
     },
-    fotoDriv: { soubor: "fotky/07-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
-    fotoDnes: { soubor: "fotky/07-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
+    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
+    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
   },
   {
-    cislo: 8,
+    cislo: 9,
     tabule: 7,
     nazev: "Klikatý potok",
     kde: "U Slavkovského rybníka, kousek od potoka Hvozdnice",
@@ -300,11 +319,11 @@ const STANOVISTE = [
       odpovedi: ["Meandry", "Vodopády", "Mosty"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
-    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
+    fotoDriv: { soubor: "fotky/09-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
+    fotoDnes: { soubor: "fotky/09-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
   },
   {
-    cislo: 9,
+    cislo: 10,
     tabule: 9,
     nazev: "Potok Hvozdnice",
     kde: "U potoka Hvozdnice",
@@ -319,11 +338,11 @@ const STANOVISTE = [
       odpovedi: ["Protože by se potok rozzlobil", "Protože by voda byla moc rychlá", "Protože by voda byla špinavá a zvířatům by škodila"],
       spravne: 2,
     },
-    fotoDriv: { soubor: "fotky/09-driv.jpg", popisek: "Potok Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
-    fotoDnes: { soubor: "fotky/09-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
+    fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Potok Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
+    fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
   },
   {
-    cislo: 10,
+    cislo: 11,
     nazev: "Jak poznáš rezervaci?",
     kde: "Cestou zpátky do Slavkova",
     kategorie: "Úvod",
@@ -338,7 +357,7 @@ const STANOVISTE = [
       odpovedi: ["Modrou hvězdou", "Žlutým kolečkem", "Dvěma červenými pruhy"],
       spravne: 2,
     },
-    fotoDriv: { soubor: "fotky/10-driv.jpg", popisek: "Archivní fotka z rezervace Hvozdnice" },
-    fotoDnes: { soubor: "fotky/10-dnes.jpg", popisek: "Cedule přírodní rezervace dnes" },
+    fotoDriv: { soubor: "fotky/11-driv.jpg", popisek: "Archivní fotka z rezervace Hvozdnice" },
+    fotoDnes: { soubor: "fotky/11-dnes.jpg", popisek: "Cedule přírodní rezervace dnes" },
   },
 ];

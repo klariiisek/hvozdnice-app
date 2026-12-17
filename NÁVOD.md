@@ -33,8 +33,8 @@ Když posuneš kolečko jinam, uprav i body trasy.
 
 ## 3. Fotky
 - Staré fotky (**dřív**) jsou už připravené ve složce `fotky/`. Číslo v názvu souboru
-  odpovídá číslu stanoviště (`01-driv.jpg` … `10-driv.jpg`).
-- Současné fotky (**dnes**) ulož jako `01-dnes.jpg`, `02-dnes.jpg` … `10-dnes.jpg`.
+  odpovídá číslu stanoviště (`01-driv.jpg` … `11-driv.jpg`).
+- Současné fotky (**dnes**) ulož jako `01-dnes.jpg`, `02-dnes.jpg` … `11-dnes.jpg`.
   Dokud chybí, aplikace ukáže šedé okénko „Fotka zatím chybí“.
 - Fotky zmenši zhruba na 1200 px na delší straně, aby se dětem rychle načítaly na mobilních datech.
 - U každé fotky uprav v `stanoviste.js` popisek a uveď zdroj (např. „Mapy.cz, 2024“).
@@ -50,7 +50,7 @@ Když posuneš kolečko jinam, uprav i body trasy.
 
 Když později něco změníš, nahraj upravený soubor znovu stejným způsobem (přepíše se).
 
-**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=5` (na všech třech místech, například na `?v=6`).
+**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=6` (na všech třech místech, například na `?v=7`).
 Prohlížeče si pak stáhnou nové texty i fotky a neukážou staré.
 
 ## 5. QR kód
