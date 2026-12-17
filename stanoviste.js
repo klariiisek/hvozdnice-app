@@ -206,23 +206,22 @@ const STANOVISTE = [
   },
   {
     cislo: 4,
-    nazev: "Klikatý potok",
-    kde: "U rybníka, kousek od potoka Hvozdnice",
+    nazev: "Mokřad u Jankova rybníka",
+    kde: "U Jankova rybníka",
     kategorie: "Voda",
     poloha: [49.90920, 17.84346],
     text:
-      "Potok Hvozdnice se vine krajinou jako had. Jeho zákrutům se říká meandry. " +
-      "V zákrutě voda na jedné straně břeh odnáší a na druhé ukládá písek a kamínky. " +
-      "Potok tak pomalu mění svou cestu. Klikatý potok také teče pomaleji než rovný " +
-      "a krajina díky tomu déle udrží vodu.",
-    ukol: "Porovnejte starou a novou fotku potoka. Najděte, co mají stejné a co jiné. Pak prstem do vzduchu nakreslete, jak se potok vine.",
+      "U Jankova rybníka je mokřad. Je to místo, kde je skoro pořád mokro, jako v bažině. " +
+      "Patří k nejcennějším částem rezervace, protože tu žijí žáby, čolci a vážky. " +
+      "Potok sem přináší bahno, a tak lidé na jaře koryto čistí, aby mokřad nezarostl.",
+    ukol: "Porovnejte staré fotky s dnešní. Kde všude vidíte vodu? Proč tady lidé museli vyhrabat bahno?",
     kviz: {
-      otazka: "Jak se říká zákrutám potoka?",
-      odpovedi: ["Meandry", "Vodopády", "Mosty"],
+      otazka: "Co je mokřad?",
+      odpovedi: ["Místo, kde je pořád mokro a žije tu hodně zvířat", "Písečná pláž", "Parkoviště pro auta"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
-    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
+    fotoDriv: { soubor: "fotky/04-driv.jpg", popisek: "Přítok Jankova rybníka: nahoře vpravo zarostlá část mokřadu, dole jarní čištění koryta – Inventarizační průzkum obratlovců PR Hvozdnice, s. 15" },
+    fotoDnes: { soubor: "fotky/04-dnes.jpg", popisek: "Mokřad dnes" },
   },
   {
     cislo: 5,
@@ -260,7 +259,7 @@ const STANOVISTE = [
       odpovedi: ["Roste z něj chleba", "Zvířata se v něm schovávají a žáby tu kladou vajíčka", "Rybník bez něj vyteče"],
       spravne: 1,
     },
-    fotoDriv: { soubor: "fotky/06-driv.jpg", popisek: "Rybník Vrbovec – " + ZDROJ_BROZURA + ", s. 21" },
+    fotoDriv: { soubor: "fotky/06-driv.jpg", popisek: "Rybník Vrbovec 22. 8. 2012, fotka z místního šetření" },
     fotoDnes: { soubor: "fotky/06-dnes.jpg", popisek: "Rybník Vrbovec dnes" },
   },
   {
@@ -285,22 +284,23 @@ const STANOVISTE = [
   {
     cislo: 8,
     tabule: 7,
-    nazev: "Jankův rybník a mokřad",
-    kde: "Mokřad u Jankova rybníka",
+    nazev: "Klikatý potok",
+    kde: "U rybníka, kousek od potoka Hvozdnice",
     kategorie: "Voda",
     poloha: [49.90444, 17.83355],
     text:
-      "U Jankova rybníka je mokřad. Je to místo, kde je skoro pořád mokro, jako v bažině. " +
-      "Patří k nejcennějším částem rezervace, protože tu žijí žáby, čolci a vážky. " +
-      "Potok sem přináší bahno, a tak lidé na jaře koryto čistí, aby mokřad nezarostl.",
-    ukol: "Podívejte se na mapu z roku 1978. Najdete na ní rybníky? Jsou dnes na stejném místě?",
+      "Potok Hvozdnice se vine krajinou jako had. Jeho zákrutům se říká meandry. " +
+      "V zákrutě voda na jedné straně břeh odnáší a na druhé ukládá písek a kamínky. " +
+      "Potok tak pomalu mění svou cestu. Klikatý potok také teče pomaleji než rovný " +
+      "a krajina díky tomu déle udrží vodu.",
+    ukol: "Porovnejte starou a novou fotku potoka. Najděte, co mají stejné a co jiné. Pak prstem do vzduchu nakreslete, jak se potok vine.",
     kviz: {
-      otazka: "Co je mokřad?",
-      odpovedi: ["Místo, kde je pořád mokro a žije tu hodně zvířat", "Písečná pláž", "Parkoviště pro auta"],
+      otazka: "Jak se říká zákrutám potoka?",
+      odpovedi: ["Meandry", "Vodopády", "Mosty"],
       spravne: 0,
     },
-    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Mapa lesa a rybníků ve SPR Hvozdnice, stav k 1. 1. 1978 (KSSPPOP Ostrava)" },
-    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Jankův rybník dnes" },
+    fotoDriv: { soubor: "fotky/08-driv.jpg", popisek: "Rezervace podél potoka Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
+    fotoDnes: { soubor: "fotky/08-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
   },
   {
     cislo: 9,
@@ -318,7 +318,7 @@ const STANOVISTE = [
       odpovedi: ["Protože by se potok rozzlobil", "Protože by voda byla moc rychlá", "Protože by voda byla špinavá a zvířatům by škodila"],
       spravne: 2,
     },
-    fotoDriv: { soubor: "fotky/09-driv.jpg", popisek: "Potok a Slavkovský rybník na staré mapě" },
+    fotoDriv: { soubor: "fotky/09-driv.jpg", popisek: "Potok Hvozdnice 10. 6. 1986, foto: Ing. Balhar" },
     fotoDnes: { soubor: "fotky/09-dnes.jpg", popisek: "Potok Hvozdnice dnes" },
   },
   {
