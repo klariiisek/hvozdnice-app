@@ -3,6 +3,8 @@
   "use strict";
 
   const rezimUprav = new URLSearchParams(location.search).has("upravy");
+  /* Verze z index.html (?v=…). Přidává se i k fotkám, aby prohlížeč neukazoval staré. */
+  const verze = new URL(document.currentScript.src).search;
   const $ = (id) => document.getElementById(id);
 
   const escapuj = (t) =>
@@ -103,7 +105,7 @@
     if (!foto || !foto.soubor) {
       return `<div class="chybi">Fotka zatím chybí${foto && foto.popisek ? ":<br>" + escapuj(foto.popisek) : ""}</div>`;
     }
-    return `<img src="${escapuj(foto.soubor)}" alt="${escapuj(foto.popisek)}" loading="lazy">
+    return `<img src="${escapuj(foto.soubor + verze)}" alt="${escapuj(foto.popisek)}" loading="lazy">
             <figcaption>${escapuj(foto.popisek)}</figcaption>`;
   }
 

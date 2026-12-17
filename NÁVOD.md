@@ -50,6 +50,9 @@ Když posuneš kolečko jinam, uprav i body trasy.
 
 Když později něco změníš, nahraj upravený soubor znovu stejným způsobem (přepíše se).
 
+**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=5` (na všech třech místech, například na `?v=6`).
+Prohlížeče si pak stáhnou nové texty i fotky a neukážou staré.
+
 ## 5. QR kód
 - Hotové QR kódy na stránku <https://klariiisek.github.io/hvozdnice-app/> jsou ve složce `qr/`:
   `qr_hvozdnice_k_tisku.png` (s nadpisem, na pracovní list), `qr_hvozdnice.png` a `qr_hvozdnice.svg`

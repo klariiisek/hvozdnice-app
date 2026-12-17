@@ -246,14 +246,15 @@ const STANOVISTE = [
   {
     cislo: 6,
     tabule: 6,
-    nazev: "Rybník Vrbovec a rákosí",
+    nazev: "Rybník Vrbovec",
     kde: "Břeh rybníka Vrbovec",
     kategorie: "Voda",
     poloha: [49.90824, 17.83808],
     text:
-      "V rákosí u břehu se skrývají ptáci a kladou se tu žabí vajíčka. Okolí rybníků obývá " +
-      "mnoho druhů ptáků.",
-    ukol: "Najděte rákosí. Nakreslete zvíře, které by tu mohlo bydlet.",
+      "Rybníky vybudovali lidé, aby v nich chovali ryby. Dnes jsou domovem i pro mnoho druhů ptáků. " +
+      "V rákosí u břehu se skrývají ptáci a žáby tu kladou vajíčka. V teplém létě může být voda " +
+      "celá zelená. Dělají to drobné řasy a rostlinky, kterých ve vodě vyroste obrovské množství.",
+    ukol: "Jakou barvu má voda na starší fotce a jakou dnes? Proč asi? Pak nakreslete zvíře, které by u rybníka mohlo bydlet.",
     kviz: {
       otazka: "Proč je rákosí u rybníka důležité?",
       odpovedi: ["Roste z něj chleba", "Zvířata se v něm schovávají a žáby tu kladou vajíčka", "Rybník bez něj vyteče"],
@@ -285,7 +286,7 @@ const STANOVISTE = [
     cislo: 8,
     tabule: 7,
     nazev: "Klikatý potok",
-    kde: "U rybníka, kousek od potoka Hvozdnice",
+    kde: "U Slavkovského rybníka, kousek od potoka Hvozdnice",
     kategorie: "Voda",
     poloha: [49.90444, 17.83355],
     text:
@@ -312,7 +313,7 @@ const STANOVISTE = [
     text:
       "Potok Hvozdnice dal jméno celé rezervaci. Jeho voda napájí rybníky, mokřady i lužní les. " +
       "Čistá voda je domovem ryb, hmyzu a dalších drobných živočichů.",
-    ukol: "Hoďte do vody list a pozorujte, kam ho proud odnese. Teče voda rychle, nebo pomalu?",
+    ukol: "Na dnešní fotce najděte věc, která do potoka nepatří. Pak hoďte do vody list a pozorujte, kam ho proud odnese.",
     kviz: {
       otazka: "Proč do potoka nesmíme házet odpadky?",
       odpovedi: ["Protože by se potok rozzlobil", "Protože by voda byla moc rychlá", "Protože by voda byla špinavá a zvířatům by škodila"],
