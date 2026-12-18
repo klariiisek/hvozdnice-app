@@ -28,7 +28,7 @@ Kdyby některé kolečko nesedělo, posuneš ho takto:
 Když v režimu úprav klikneš kamkoli do mapy, ukáže se poloha toho místa.
 Podle zastávek stezky si pomoz na Mapy.cz (letecká mapa).
 
-**Čára trasy** vede po skutečných cestách z OpenStreetMap. Body jsou v `TRASA = [ ... ]`.
+**Čára trasy** vede po cestách z databáze ZABAGED (ČÚZK), takže sedí na cesty v mapě. Body jsou v `TRASA = [ ... ]`.
 Když posuneš kolečko jinam, uprav i body trasy.
 
 ## 3. Fotky
@@ -50,7 +50,7 @@ Když posuneš kolečko jinam, uprav i body trasy.
 
 Když později něco změníš, nahraj upravený soubor znovu stejným způsobem (přepíše se).
 
-**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=7` (na všech třech místech, například na `?v=8`).
+**Důležité:** při každé změně zvyš v `index.html` číslo u `?v=8` (na všech třech místech, například na `?v=9`).
 Prohlížeče si pak stáhnou nové texty i fotky a neukážou staré.
 
 ## 5. QR kód
@@ -75,5 +75,5 @@ Prohlížeče si pak stáhnou nové texty i fotky a neukážou staré.
 ## Do SOČ (metodika)
 Aplikace je postavená na knihovně Leaflet. Mapové podklady jsou od ČÚZK:
 Základní topografická mapa a Ortofoto (letecká mapa). Jsou to otevřená data, která se smí používat zdarma.
-Průběh cest je převzatý z OpenStreetMap (© přispěvatelé OpenStreetMap). V rohu mapy je vždy uvedeno „© ČÚZK“
+Průběh cest je převzatý z databáze ZABAGED® (© ČÚZK), ze které vychází i Základní topografická mapa. V rohu mapy je vždy uvedeno „© ČÚZK“
 a to tam musí zůstat.
